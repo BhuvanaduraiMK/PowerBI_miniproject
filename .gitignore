@@ -1,0 +1,13 @@
+# Power BI temporary files
+*.tmp
+*.log
+*.pbix.autosave
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# Backup / compressed files
+*.bak
+*.zip
+*.rar
